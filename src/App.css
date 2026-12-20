@@ -1057,3 +1057,94 @@ footer .copyright {
     gap: 12px;
   }
 }
+
+
+/* =========================================
+   FLOATING QUICK CONTACT BUTTONS
+========================================= */
+
+.floating-contact {
+  position: fixed;
+  right: 22px;
+  bottom: 24px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.floating-contact a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 145px;
+  padding: 14px 18px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.floating-contact a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 26px rgba(0, 0, 0, 0.3);
+}
+
+.floating-contact a span:first-child {
+  font-size: 21px;
+  line-height: 1;
+}
+
+.floating-call {
+  background: #173b5c;
+  border: 1px solid var(--gold);
+}
+
+.floating-whatsapp {
+  background: #25d366;
+}
+
+@media (max-width: 600px) {
+  .floating-contact {
+    right: 14px;
+    bottom: 16px;
+    gap: 9px;
+  }
+
+  .floating-contact a {
+    min-width: 132px;
+    padding: 12px 15px;
+    font-size: 13px;
+  }
+}
+
+/* Service area directory */
+.service-areas-section {
+  padding: 90px 8%;
+  background: #f7f8fa;
+}
+.areas-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 1100px;
+  margin: 35px auto;
+}
+.area-group, .area-seo-copy {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #e5e8ed;
+  border-radius: 14px;
+}
+.area-group h3, .area-seo-copy h3 { color: #173b5c; margin: 0 0 12px; }
+.area-group p, .area-seo-copy p { color: #586574; line-height: 1.75; }
+.area-group ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; padding-left: 20px; color: #303d4a; }
+.area-seo-copy { max-width: 1100px; margin: 0 auto; }
+@media (max-width: 700px) {
+  .areas-content { grid-template-columns: 1fr; }
+  .service-areas-section { padding: 60px 5%; }
+  .area-group ul { grid-template-columns: 1fr; }
+}

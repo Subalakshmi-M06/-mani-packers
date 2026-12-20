@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mani-packers.vercel.app/sitemap.xml

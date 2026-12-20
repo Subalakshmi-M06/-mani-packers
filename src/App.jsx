@@ -409,6 +409,32 @@ function App() {
 
       </section>
 
+      {/* Service Areas and Local SEO */}
+      <section className="service-areas-section" id="service-areas">
+        <div className="section-heading">
+          <p className="section-label">OUR SERVICE NETWORK</p>
+          <h2>Packers & Movers in <span>Madurai and Nearby Districts.</span></h2>
+          <p>Contact Mani Packers & Movers to confirm availability, moving schedules and a quote for your area.</p>
+        </div>
+        <div className="areas-content">
+          <div className="area-group">
+            <h3>Madurai Local Areas</h3>
+            <p>We serve customers across Madurai and nearby neighborhoods, subject to route and booking confirmation.</p>
+            <ul>{["Anna Nagar", "KK Nagar", "Arapalayam", "Periyar", "SS Colony", "Vilangudi", "Mattuthavani", "Andalpuram", "Madakulam", "K. Pudur", "Kochadai", "Tirunagar", "Tirupparankundram", "Tirumangalam"].map(area => <li key={area}>{area}, Madurai</li>)}</ul>
+          </div>
+          <div className="area-group">
+            <h3>Districts & Cities</h3>
+            <p>For intercity and long-distance household, office and domestic relocation, ask our team about service availability.</p>
+            <ul>{["Madurai", "Theni", "Dindigul", "Virudhunagar", "Coimbatore", "Sivagangai", "Salem"].map(area => <li key={area}>Packers and Movers in {area}</li>)}</ul>
+          </div>
+        </div>
+        <div className="area-seo-copy">
+          <h3>Moving and Shifting Services in Madurai</h3>
+          <p>Looking for packers and movers in Madurai, house shifting services in Madurai, office relocation or affordable moving assistance? Mani Packers & Movers is based in Kochadai, Madurai. Contact us to discuss packing, loading, transportation and unloading requirements. Customers searching for packers and movers near me or movers in Kochadai can reach us by phone or WhatsApp for a service enquiry and estimate.</p>
+          <p>Availability and pricing depend on the pickup and delivery locations, inventory, access conditions and requested moving date. We confirm service coverage and quote details directly before booking.</p>
+        </div>
+      </section>
+
       {/* Footer */}
       <footer>
 
@@ -429,10 +455,34 @@ function App() {
         </div>
 
         <p className="copyright">
-          © 2026 Mani Packers & Movers. All Rights Reserved.
+          © 2027 Mani Packers & Movers. All Rights Reserved.
         </p>
 
       </footer>
+
+      {/* Floating Call and WhatsApp buttons */}
+      <div className="floating-contact" aria-label="Quick contact">
+        <a
+          href="tel:+918667461656"
+          className="floating-call"
+          aria-label="Call Mani Packers and Movers"
+          title="Call Now"
+        >
+          <span aria-hidden="true">☎</span>
+          <span>Call</span>
+        </a>
+        <a
+          href="https://wa.me/918667461656"
+          target="_blank"
+          rel="noreferrer"
+          className="floating-whatsapp"
+          aria-label="Chat with Mani Packers and Movers on WhatsApp"
+          title="WhatsApp Us"
+        >
+          <span aria-hidden="true">☏</span>
+          <span>WhatsApp</span>
+        </a>
+      </div>
 
     </div>
   );
